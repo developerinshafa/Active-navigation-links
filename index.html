@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Header UI</title>
+</head>
+
+<!-- DEFAULT PAGE COLOR (MAIN BACKGROUND) -->
+<body class="bg-blue-100 transition-all duration-300">
+
+<!-- HEADER -->
+<header id="header"
+  class="bg-white shadow-md sticky top-0 z-50 transition-all duration-300">
+
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+    <!-- LOGO -->
+    <h1 class="text-2xl font-bold text-indigo-600">
+      Book Store
+    </h1>
+
+    <!-- MENU -->
+    <ul class="hidden md:flex gap-8 font-medium text-gray-700">
+      <li class="hover:bg-indigo-600 hover:text-indigo-50 cursor-pointer rounded-lg px-2 py-1">Home</li>
+      <li class="hover:bg-indigo-600 hover:text-indigo-50 cursor-pointer rounded-lg px-2 py-1">Products</li>
+      <li class="hover:bg-indigo-600 hover:text-indigo-50 cursor-pointer rounded-lg px-2 py-1">About</li>
+      <li class="hover:bg-indigo-600 hover:text-indigo-50 cursor-pointer rounded-lg px-2 py-1">Contact</li>
+    </ul>
+  </div>
+</header>
+
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
